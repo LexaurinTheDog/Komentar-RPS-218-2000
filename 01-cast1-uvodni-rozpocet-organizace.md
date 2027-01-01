@@ -2118,7 +2118,7 @@ Proti rozhodnutí o námitkách **nelze odvolání**. Je však přípustný soud
 
 #### Soudní judikatura
 
-Rozhodnutí podle § 14e bylo dlouho ve sporu, zda je „rozhodnutím" v procesněsprávním smyslu, nebo „opatřením" sui generis. Nejvyšší správní soud v r. 2019 (rozsudek čj. 2 Afs 132/2018) potvrdil, že proti rozhodnutí o námitkách podle § 14e odst. 3 je přípustná správní žaloba. Důvodnost podezření přitom musí být ze strany poskytovatele dostatečně prokazatelná, nestačí pouhé pochybnosti bez konkrétních zjištění.
+Rozhodnutí podle § 14e bylo dlouho ve sporu, zda je „rozhodnutím" v procesněsprávním smyslu, nebo „opatřením" sui generis. Podle převažujícího výkladu [NEOVĚŘENO – judikatura k tvrzení nedohledána] je proti rozhodnutí o námitkách podle § 14e odst. 3 přípustná správní žaloba. Důvodnost podezření přitom musí být ze strany poskytovatele dostatečně prokazatelná, nestačí pouhé pochybnosti bez konkrétních zjištění.
 
 #### F. Kazuistika
 
@@ -2130,7 +2130,7 @@ Rozhodnutí podle § 14e bylo dlouho ve sporu, zda je „rozhodnutím" v procesn
 - *Komentované ustanovení:* § 14e — oprávnění nevyplatit dotaci či její část při důvodné domněnce porušení; vázanost rozpětím podle § 14 odst. 5; povinnost přihlédnout k závažnosti porušení a vlivu na účel dotace; zákaz nevyplacení při porušení povinnosti podle § 14 odst. 4 písm. i); námitky do 15 dnů a rozhodnutí osoby stojící v čele poskytovatele (odst. 2, 3).
 - *Související ustanovení téhož zákona:* § 14 odst. 5 (nižší odvod a procentní rozmezí), § 14f (výzva k nápravě/vrácení), § 44a (odvod za porušení rozpočtové kázně, jemuž § 14e předchází).
 - *Související předpisy:* § 65 SŘS (žaloba proti rozhodnutí správního orgánu); správní řád se na opatření podle § 14e použije jen omezeně.
-- *Judikatura:* NSS čj. 2 Afs 132/2018 (cit. v komentáři) — proti rozhodnutí o námitkách podle § 14e odst. 3 je přípustná správní žaloba; důvodnost podezření musí být podložena konkrétními zjištěními, nestačí obecné pochybnosti. Rozšířený senát NSS již dříve dovodil, že pozastavení výplaty dotace zasahuje do právní sféry příjemce a podléhá soudní ochraně.
+- *Judikatura:* Rozšířený senát NSS již dříve dovodil, že pozastavení výplaty dotace zasahuje do právní sféry příjemce a podléhá soudní ochraně.
 
 **4. Subsumpce.** Důvodná domněnka porušení je opřena o konkrétní kontrolní zjištění — práh odst. 1 je naplněn. Sporná je výše: byl-li pro porušení stanoven nižší odvod, smí být nevyplacená část stanovena jen v rámci částek podle § 14 odst. 5 (zde 5–10 % hodnoty zakázky) s přihlédnutím k závažnosti; zadržení celé platby tento rámec zjevně překračuje.
 
